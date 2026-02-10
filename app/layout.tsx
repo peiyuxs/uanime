@@ -6,6 +6,7 @@ import { Suspense } from "react";
 import { Analytics as VercelAnalytics } from "@vercel/analytics/react";
 import Navbar from "@/components/layout/navbar";
 import { ClerkProvider } from "@clerk/nextjs";
+import MyMapComponent from "@/components/layout/map";
 
 export const metadata = {
   title: "Precedent - Building blocks for your Next.js project",
@@ -28,6 +29,7 @@ export default async function RootLayout({
             <Navbar />
           </Suspense>
           <main className="flex min-h-screen w-full flex-col items-center justify-center py-32">
+            <MyMapComponent />
             {children}
           </main>
           <Footer />
