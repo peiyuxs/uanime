@@ -8,10 +8,10 @@ import Navbar from "@/components/layout/navbar";
 import { ClerkProvider } from "@clerk/nextjs";
 
 export const metadata = {
-  title: "Precedent - Building blocks for your Next.js project",
+  title: "Everyday Girl Club - Connect, Create, Celebrate",
   description:
-    "Precedent is the all-in-one solution for your Next.js project. It includes a design system, authentication, analytics, and more.",
-  metadataBase: new URL("https://precedent.dev"),
+    "Join Singapore's vibrant community of women supporting women. Discover events, make friends, and create unforgettable memories with Everyday Girl Club.",
+  metadataBase: new URL("https://everydaygirlclub.sg"),
 };
 
 export default async function RootLayout({
@@ -20,10 +20,10 @@ export default async function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <ClerkProvider>
+    <ClerkProvider publishableKey={process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY}>
       <html lang="en">
         <body className={cx(sfPro.variable, inter.variable)}>
-          <div className="fixed h-screen w-full bg-gradient-to-br from-indigo-50 via-white to-cyan-100" />
+          <div className="fixed h-screen w-full bg-gradient-to-br from-pink-50 via-white to-rose-50" />
           <Suspense fallback="...">
             <Navbar />
           </Suspense>
